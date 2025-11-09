@@ -9,16 +9,16 @@ int main() {
     int a = rand() % 10;
     int b;
 
-    cout << "Введіть число (b): ";
+    cout << "number (b): ";
     cin >> b;
 
     while (true) {
         if (a == b) {
-            cout << "Ви вгадали!" << endl;
+            cout << "you win!" << endl;
             break;
         }
         else {
-            cout << "Не вгадали, спробуйте ще раз: ";
+            cout << "Incorrect, try again: ";
             cin >> b;
         }
     }
